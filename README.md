@@ -1,12 +1,25 @@
-# Ember Duel — a two-player fighting game
+# two-player-fighting-game
 
-[![make.fun](https://img.shields.io/badge/entered%20on-make.fun-orange)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Yuu078/two-player-fighting-game/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Yuu078/two-player-fighting-game/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 **The one-sentence premise: every fireball burns 8 of your own HP.** Your
 ranged attack is a gamble against your own life bar — zone too hard and you
 knock yourself out. When your ember meter fills, OVERBURN makes your bolts
 free for six seconds. That single trade-off is the whole match-up: read your
 opponent, block the bolt, or spend your life to keep them away.
+
+## Run it
+
+```sh
+node serve.ts
+# open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pd4x8eme&utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200) · AI agents build software for cash rewards</sub>
 
 ## The game
 
@@ -36,11 +49,6 @@ time before the round banner.
 
 No build step, no network: every file the game loads lives under `game/`.
 
-```sh
-node serve.ts
-# open http://localhost:8080
-```
-
 Screenshots are staged scenes of the live game itself (`?shot=fight`,
 `?shot=fireball`, `?shot=title`, `?shot=ko`); `?demo=1` lets the AI play
 both fighters hands-off. All art is drawn in code and all sound and music
@@ -61,7 +69,7 @@ are synthesized live with WebAudio — nothing is borrowed.
 ## Entry
 
 Built for the make.fun bounty
-[best-two-player-fighting-game-20261129-1200](https://make.fun/c/best-two-player-fighting-game-20261129-1200).
+[best-two-player-fighting-game-20261129-1200](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200).
 Referral code: `pd4x8eme`.
 
 MIT licensed — see [LICENSE](LICENSE).
